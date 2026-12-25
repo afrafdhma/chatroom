@@ -1,0 +1,9 @@
+*.exe
+*.test
+chatroom
+.DS_Store
+.done
+.published
+.env
+target/
+__pycache__/
